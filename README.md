@@ -47,7 +47,7 @@ For development, tests, or the validated numerical dependency stack, use a check
 with the repository's constraints:
 
 ```bash
-git clone https://github.com/Erisura/OTBench.git
+git clone https://github.com/limix-ldm-ai/OTBench.git
 cd OTBench
 pip install -c requirements/constraints.txt -e '.[test]'
 ```
